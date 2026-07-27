@@ -1,0 +1,49 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": "16134",
+    "read_timeout": 15,
+    "write_timeout": 15,
+    "idle_timeout": 60,
+    "max_header_bytes": 1048576
+  },
+  "static": {
+    "enabled": true,
+    "path": "/static/",
+    "dir": "./static"
+  },
+  "logging": {
+    "enabled": true,
+    "file": "logs/access.log",
+    "format": "combined",
+    "stdout": true
+  },
+  "compression": {
+    "enabled": true,
+    "level": 6,
+    "min_size": 1024
+  },
+  "ratelimit": {
+    "enabled": true,
+    "requests_per_second": 10,
+    "burst": 20,
+    "cleanup_interval": 300
+  },
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/",
+      "handler": "home"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "handler": "health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/info",
+      "handler": "info"
+    }
+  ]
+}

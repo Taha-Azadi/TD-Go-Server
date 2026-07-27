@@ -1,0 +1,100 @@
+[2026-07-27 19:49:17] INFO: 🚀 TD-Go-Server v1.0.0 starting on http://0.0.0.0:8080
+[2026-07-27 19:49:17] INFO: 📁 Static files: /static/ -> ./static
+[2026-07-27 19:49:17] INFO: ⚡ Rate limit: 10 req/s (burst: 20)
+[2026-07-27 19:49:51] INFO: 🛑 Shutting down server gracefully...
+[2026-07-27 19:49:51] INFO: 👋 Server stopped.
+[2026-07-27 19:49:54] INFO: 🚀 TD-Go-Server v1.0.0 starting on http://127.0.0.1:8080
+[2026-07-27 19:49:54] INFO: 📁 Static files: /static/ -> ./static
+[2026-07-27 19:49:54] INFO: ⚡ Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:19:49:58 +0330] "GET / HTTP/1.1" OK 1.0026ms
+127.0.0.1 - - [27/Jul/2026:19:49:58 +0330] "GET /favicon.ico HTTP/1.1" Not Found 13.5356ms
+127.0.0.1 - - [27/Jul/2026:19:50:00 +0330] "GET /static/ HTTP/1.1" Not Found 691.5µs
+127.0.0.1 - - [27/Jul/2026:19:50:18 +0330] "GET /static/ HTTP/1.1" Not Found 11.2834ms
+127.0.0.1 - - [27/Jul/2026:19:50:18 +0330] "GET /static/ HTTP/1.1" Not Found 582.1µs
+[2026-07-27 19:50:21] INFO: 🛑 Shutting down server gracefully...
+[2026-07-27 19:50:21] INFO: 👋 Server stopped.
+[2026-07-27 19:50:23] INFO: 🚀 TD-Go-Server v1.0.0 starting on http://127.0.0.1:8080
+[2026-07-27 19:50:23] INFO: 📁 Static files: /static/ -> ./static
+[2026-07-27 19:50:23] INFO: ⚡ Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:19:50:26 +0330] "GET / HTTP/1.1" OK 651.6µs
+127.0.0.1 - - [27/Jul/2026:19:50:28 +0330] "GET /static/ HTTP/1.1" Not Found 997.8µs
+[2026-07-27 19:59:48] INFO: 🛑 Shutting down server gracefully...
+[2026-07-27 19:59:48] INFO: 👋 Server stopped.
+[2026-07-27 20:02:19] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:8080
+[2026-07-27 20:02:19] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:02:19] INFO: Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:20:02:21 +0330] "GET / HTTP/1.1" OK 1.0015ms
+127.0.0.1 - - [27/Jul/2026:20:02:23 +0330] "GET /static/ HTTP/1.1" Not Found 529.1µs
+[2026-07-27 20:07:42] INFO: Shutting down server gracefully...
+[2026-07-27 20:07:42] INFO: Server stopped.
+[2026-07-27 20:07:55] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:8080
+[2026-07-27 20:07:55] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:07:55] INFO: Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:20:07:57 +0330] "GET / HTTP/1.1" OK 999.4µs
+127.0.0.1 - - [27/Jul/2026:20:08:00 +0330] "GET /static/ HTTP/1.1" Not Found 0s
+[2026-07-27 20:10:49] INFO: Shutting down server gracefully...
+[2026-07-27 20:10:49] INFO: Server stopped.
+[2026-07-27 20:11:11] INFO: TD-Go-Server v1.0.0 starting on http://0.0.0.0:8080
+[2026-07-27 20:11:11] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:11:11] INFO: Rate limit: 10 req/s (burst: 20)
+[2026-07-27 20:13:03] INFO: Shutting down server gracefully...
+[2026-07-27 20:13:03] INFO: Server stopped.
+[2026-07-27 20:13:05] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:80809
+[2026-07-27 20:13:05] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:13:05] INFO: Rate limit: 10 req/s (burst: 20)
+[2026-07-27 20:13:05] ERROR: Server error: listen tcp: address 80809: invalid port
+[2026-07-27 20:13:35] INFO: Shutting down server gracefully...
+[2026-07-27 20:13:35] INFO: Server stopped.
+[2026-07-27 20:13:48] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:16134
+[2026-07-27 20:13:48] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:13:48] INFO: Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:20:13:52 +0330] "GET / HTTP/1.1" OK 3.7096ms
+127.0.0.1 - - [27/Jul/2026:20:13:52 +0330] "GET /favicon.ico HTTP/1.1" Not Found 0s
+127.0.0.1 - - [27/Jul/2026:20:13:54 +0330] "GET /static/ HTTP/1.1" Not Found 1.6568ms
+[2026-07-27 20:20:03] INFO: Shutting down server gracefully...
+[2026-07-27 20:20:03] INFO: Server stopped.
+[2026-07-27 20:20:21] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:16134
+[2026-07-27 20:20:21] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:20:21] INFO: Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:20:20:21 +0330] "GET /static/ HTTP/1.1" OK 1.2103ms
+127.0.0.1 - - [27/Jul/2026:20:20:21 +0330] "GET / HTTP/1.1" OK 5.5517ms
+127.0.0.1 - - [27/Jul/2026:20:20:25 +0330] "GET /static/test.txt HTTP/1.1" OK 148.9362ms
+127.0.0.1 - - [27/Jul/2026:20:20:31 +0330] "GET /static/test.txt HTTP/1.1" Not Modified 1.0022ms
+127.0.0.1 - - [27/Jul/2026:20:20:33 +0330] "GET /static/test.txt HTTP/1.1" OK 1.002ms
+127.0.0.1 - - [27/Jul/2026:20:22:34 +0330] "GET /static/ HTTP/1.1" OK 1.1269ms
+127.0.0.1 - - [27/Jul/2026:20:28:25 +0330] "GET /api/health HTTP/1.1" OK 3.9013ms
+127.0.0.1 - - [27/Jul/2026:20:28:27 +0330] "GET /api/info HTTP/1.1" OK 1.0019ms
+127.0.0.1 - - [27/Jul/2026:20:28:33 +0330] "GET /api/info HTTP/1.1" OK 1.008ms
+[2026-07-27 20:28:41] INFO: Shutting down server gracefully...
+[2026-07-27 20:28:41] INFO: Server stopped.
+[2026-07-27 20:28:54] INFO: TD-Go-Server v1.0.0 starting on http://127.0.0.1:16134
+[2026-07-27 20:28:54] INFO: Static files: /static/ -> ./static
+[2026-07-27 20:28:54] INFO: Rate limit: 10 req/s (burst: 20)
+127.0.0.1 - - [27/Jul/2026:20:28:55 +0330] "GET /static/ HTTP/1.1" OK 126.8207ms
+127.0.0.1 - - [27/Jul/2026:20:29:04 +0330] "GET /static/ HTTP/1.1" OK 996.6µs
+127.0.0.1 - - [27/Jul/2026:20:29:11 +0330] "GET /static/ HTTP/1.1" OK 12.0003ms
+127.0.0.1 - - [27/Jul/2026:20:29:21 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:29:23 +0330] "GET /static/ HTTP/1.1" OK 1.0001ms
+127.0.0.1 - - [27/Jul/2026:20:29:32 +0330] "GET /static/ HTTP/1.1" OK 1.1227ms
+127.0.0.1 - - [27/Jul/2026:20:29:40 +0330] "GET /static/ HTTP/1.1" OK 9.2553ms
+127.0.0.1 - - [27/Jul/2026:20:29:42 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:29:58 +0330] "GET /static/ HTTP/1.1" OK 0s
+127.0.0.1 - - [27/Jul/2026:20:30:00 +0330] "GET /static/ HTTP/1.1" OK 1.0383ms
+127.0.0.1 - - [27/Jul/2026:20:30:03 +0330] "GET /static/ HTTP/1.1" Not Modified 745.7µs
+127.0.0.1 - - [27/Jul/2026:20:30:07 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:08 +0330] "GET /static/ HTTP/1.1" OK 16.9083ms
+127.0.0.1 - - [27/Jul/2026:20:30:08 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:12 +0330] "GET /static/ HTTP/1.1" OK 0s
+127.0.0.1 - - [27/Jul/2026:20:30:13 +0330] "GET /static/ HTTP/1.1" Not Modified 388.3µs
+127.0.0.1 - - [27/Jul/2026:20:30:24 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:25 +0330] "GET /static/ HTTP/1.1" OK 0s
+127.0.0.1 - - [27/Jul/2026:20:30:26 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:32 +0330] "GET /static/ HTTP/1.1" OK 127.1503ms
+127.0.0.1 - - [27/Jul/2026:20:30:34 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:37 +0330] "GET /static/ HTTP/1.1" Not Modified 0s
+127.0.0.1 - - [27/Jul/2026:20:30:38 +0330] "GET /static/ HTTP/1.1" OK 999.1µs
+127.0.0.1 - - [27/Jul/2026:20:30:43 +0330] "GET /static/ HTTP/1.1" OK 536.3µs
+127.0.0.1 - - [27/Jul/2026:20:30:56 +0330] "GET /static/ HTTP/1.1" Not Modified 1.0004ms
+127.0.0.1 - - [27/Jul/2026:20:31:04 +0330] "GET /static/ HTTP/1.1" OK 1.5551ms
+[2026-07-27 20:31:08] INFO: Shutting down server gracefully...
+[2026-07-27 20:31:10] INFO: Server stopped.
